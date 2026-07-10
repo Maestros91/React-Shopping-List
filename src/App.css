@@ -1,0 +1,73 @@
+.container {
+
+  padding: 0px;
+  margin: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  list-style: none;
+  border: none;
+
+}
+
+.inputField {
+
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+
+}
+
+.input {
+
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  width: 250px;
+
+}
+
+button {
+
+  border-radius: 8px;
+  border: none;
+  width: 80px;
+  cursor: pointer;
+
+}
+
+.addButton {
+
+  background-color: rgb(38, 94, 75);
+  color: white;
+
+}
+
+.ol {
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 400px;
+  padding: 0;
+
+}
+
+.li {
+
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 8px;
+  
+}
+
+.btn-group {
+  display: flex;
+  gap: 8px;
+}
